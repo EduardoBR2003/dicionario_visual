@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "86624085692",
+    "project_id": "dicionario-visual-7b8a3",
+    "storage_bucket": "dicionario-visual-7b8a3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:86624085692:android:1a61de61a044fe7a4f92b9",
+        "android_client_info": {
+          "package_name": "br.edu.eduardo.dicionario_visual"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRHQ1uUZ0ue9K85W_lKLco5o41uCfYPbA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
